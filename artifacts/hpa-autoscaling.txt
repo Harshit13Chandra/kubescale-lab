@@ -1,0 +1,2 @@
+NAME            REFERENCE                  TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+kubescale-app   Deployment/kubescale-app   cpu: 2%/50%   2         8         8          6m14s

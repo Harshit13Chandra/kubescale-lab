@@ -1,0 +1,9 @@
+NAME                             CPU(cores)   MEMORY(bytes)   
+kubescale-app-5fd9c6b5df-2fnbn   3m           35Mi            
+kubescale-app-5fd9c6b5df-5gpx5   3m           36Mi            
+kubescale-app-5fd9c6b5df-5khl4   3m           35Mi            
+kubescale-app-5fd9c6b5df-cfprf   2m           35Mi            
+kubescale-app-5fd9c6b5df-clkzg   3m           36Mi            
+kubescale-app-5fd9c6b5df-m2p8s   3m           36Mi            
+kubescale-app-5fd9c6b5df-tjfvv   3m           36Mi            
+kubescale-app-5fd9c6b5df-zjscf   3m           36Mi            

@@ -1,0 +1,69 @@
+source .venv/bin/activate
+
+
+dashboard api
+
+uvicorn app.main:app \
+  --app-dir dashboard-api \
+  --host 127.0.0.1 \
+  --port 8080 --reload
+
+
+react frontend
+cd dashboard
+npm run dev
+
+
+Application port-forward
+
+kubectl port-forward \
+  -n kubescale service/kubescale-app 8000:80
+
+
+Disable HPA
+
+kubectl delete hpa kubescale-app -n kubescale
+
+verify deletion
+
+kubectl get hpa -n kubescale
+
+
+Manual Scaling
+
+kubectl scale deployment kubescale-app \
+  --replicas=4 -n kubescale
+
+
+
+
+Enable HPA again
+
+kubectl apply -f k8s/autoscaling/hpa.yaml
+
+See config
+kubectl get hpa -n kubescale
+
+
+
+Load generator
+python load-generator/load.py
+
+
+disable HPA to keep cluster stable
+
+
+Show the existing version
+
+kubectl get deployment kubescale-app -n kubescale \
+  -o jsonpath='{.spec.template.spec.containers[0].image}{"\n"}'
+
+
+Live application
+curl -s http://localhost:8000/info
+
+
+Trigger Update
+
+kubectl set image deployment/kubescale-app \
+  app=kubescale-app:v2.0.0 -n kubescale

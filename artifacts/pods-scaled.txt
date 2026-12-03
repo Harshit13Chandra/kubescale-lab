@@ -1,0 +1,9 @@
+NAME                             READY   STATUS    RESTARTS   AGE    IP           NODE                NOMINATED NODE   READINESS GATES
+kubescale-app-5fd9c6b5df-2fnbn   1/1     Running   0          3m7s   10.244.1.5   kubescale-worker2   <none>           <none>
+kubescale-app-5fd9c6b5df-5gpx5   1/1     Running   0          38m    10.244.1.3   kubescale-worker2   <none>           <none>
+kubescale-app-5fd9c6b5df-5khl4   1/1     Running   0          3m7s   10.244.1.6   kubescale-worker2   <none>           <none>
+kubescale-app-5fd9c6b5df-cfprf   1/1     Running   0          3m7s   10.244.3.6   kubescale-worker    <none>           <none>
+kubescale-app-5fd9c6b5df-clkzg   1/1     Running   0          42m    10.244.3.2   kubescale-worker    <none>           <none>
+kubescale-app-5fd9c6b5df-m2p8s   1/1     Running   0          3m7s   10.244.3.5   kubescale-worker    <none>           <none>
+kubescale-app-5fd9c6b5df-tjfvv   1/1     Running   0          38m    10.244.3.3   kubescale-worker    <none>           <none>
+kubescale-app-5fd9c6b5df-zjscf   1/1     Running   0          42m    10.244.1.2   kubescale-worker2   <none>           <none>

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: kubescale-app
+  namespace: kubescale
+spec:
+  type: ClusterIP
+  selector:
+    app: kubescale-app
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
